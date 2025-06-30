@@ -14,7 +14,7 @@
 
 - Google Distributed Code Jam 2016: Round 2. Ranked 175th out of 800+.
 
-- Google CTF 2023: Ranked 136th out of 600+.
+- Google CTF 2025: Ranked 183th out of 276.
 
 - [Bioinformatics Contest 2021](/certificates/certificate_bioinformatics_contest_2021.pdf): Ranked 499th.
 
