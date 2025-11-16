@@ -1,6 +1,400 @@
 {
     "seasons": [
         {
+            "name": "2025",
+            "url": "https://www.facebook.com/codingcompetitions/hacker-cup/2025",
+            "contests": [
+                {
+                    "name": "practice-round",
+                    "url": "https://www.facebook.com/codingcompetitions/hacker-cup/2025/practice-round",
+                    "problems": [
+                        {
+                            "name": "Warm Up",
+                            "url": "https://www.facebook.com/codingcompetitions/hacker-cup/2025/practice-round/problems/A"
+                        },
+                        {
+                            "name": "Zone In",
+                            "url": "https://www.facebook.com/codingcompetitions/hacker-cup/2025/practice-round/problems/B"
+                        },
+                        {
+                            "name": "Monkey Around",
+                            "url": "https://www.facebook.com/codingcompetitions/hacker-cup/2025/practice-round/problems/C"
+                        },
+                        {
+                            "name": "Plan Out",
+                            "url": "https://www.facebook.com/codingcompetitions/hacker-cup/2025/practice-round/problems/D"
+                        },
+                        {
+                            "name": "Pay Off",
+                            "url": "https://www.facebook.com/codingcompetitions/hacker-cup/2025/practice-round/problems/E"
+                        }
+                    ]
+                },
+                {
+                    "name": "round-1",
+                    "url": "https://www.facebook.com/codingcompetitions/hacker-cup/2025/round-1",
+                    "problems": [
+                        {
+                            "name": "Snake Scales (Chapter 1)",
+                            "url": "https://www.facebook.com/codingcompetitions/hacker-cup/2025/round-1/problems/A1"
+                        },
+                        {
+                            "name": "Snake Scales (Chapter 2)",
+                            "url": "https://www.facebook.com/codingcompetitions/hacker-cup/2025/round-1/problems/A2"
+                        },
+                        {
+                            "name": "Final Product (Chapter 1)",
+                            "url": "https://www.facebook.com/codingcompetitions/hacker-cup/2025/round-1/problems/B1"
+                        },
+                        {
+                            "name": "Final Product (Chapter 2)",
+                            "url": "https://www.facebook.com/codingcompetitions/hacker-cup/2025/round-1/problems/B2"
+                        },
+                        {
+                            "name": "Narrowing Down",
+                            "url": "https://www.facebook.com/codingcompetitions/hacker-cup/2025/round-1/problems/C"
+                        },
+                        {
+                            "name": "Crash Course",
+                            "url": "https://www.facebook.com/codingcompetitions/hacker-cup/2025/round-1/problems/D"
+                        }
+                    ]
+                },
+                {
+                    "name": "round-2",
+                    "url": "https://www.facebook.com/codingcompetitions/hacker-cup/2025/round-2",
+                    "problems": [
+                        {
+                            "name": "Deciding Points",
+                            "url": "https://www.facebook.com/codingcompetitions/hacker-cup/2025/round-2/problems/A"
+                        },
+                        {
+                            "name": "Defining Prizes",
+                            "url": "https://www.facebook.com/codingcompetitions/hacker-cup/2025/round-2/problems/B"
+                        },
+                        {
+                            "name": "Designing Paths",
+                            "url": "https://www.facebook.com/codingcompetitions/hacker-cup/2025/round-2/problems/C"
+                        },
+                        {
+                            "name": "Dividing Passcodes",
+                            "url": "https://www.facebook.com/codingcompetitions/hacker-cup/2025/round-2/problems/D"
+                        },
+                        {
+                            "name": "Descending Platforms",
+                            "url": "https://www.facebook.com/codingcompetitions/hacker-cup/2025/round-2/problems/E"
+                        }
+                    ]
+                },
+                {
+                    "name": "round-3",
+                    "url": "https://www.facebook.com/codingcompetitions/hacker-cup/2025/round-3",
+                    "problems": []
+                },
+                {
+                    "name": "final-round",
+                    "url": "https://www.facebook.com/codingcompetitions/hacker-cup/2025/final-round",
+                    "problems": []
+                }
+            ]
+        },
+        {
+            "name": "2024",
+            "url": "https://www.facebook.com/codingcompetitions/hacker-cup/2024",
+            "contests": [
+                {
+                    "name": "practice-round",
+                    "url": "https://www.facebook.com/codingcompetitions/hacker-cup/2024/practice-round",
+                    "problems": [
+                        {
+                            "name": "Walk the Line",
+                            "url": "https://www.facebook.com/codingcompetitions/hacker-cup/2024/practice-round/problems/A"
+                        },
+                        {
+                            "name": "Line by Line",
+                            "url": "https://www.facebook.com/codingcompetitions/hacker-cup/2024/practice-round/problems/B"
+                        },
+                        {
+                            "name": "Fall in Line",
+                            "url": "https://www.facebook.com/codingcompetitions/hacker-cup/2024/practice-round/problems/C"
+                        },
+                        {
+                            "name": "Line of Delivery (Part 1)",
+                            "url": "https://www.facebook.com/codingcompetitions/hacker-cup/2024/practice-round/problems/D1"
+                        },
+                        {
+                            "name": "Line of Delivery (Part 2)",
+                            "url": "https://www.facebook.com/codingcompetitions/hacker-cup/2024/practice-round/problems/D2"
+                        }
+                    ]
+                },
+                {
+                    "name": "round-1",
+                    "url": "https://www.facebook.com/codingcompetitions/hacker-cup/2024/round-1",
+                    "problems": [
+                        {
+                            "name": "Subsonic Subway",
+                            "url": "https://www.facebook.com/codingcompetitions/hacker-cup/2024/round-1/problems/A"
+                        },
+                        {
+                            "name": "Prime Subtractorization",
+                            "url": "https://www.facebook.com/codingcompetitions/hacker-cup/2024/round-1/problems/B"
+                        },
+                        {
+                            "name": "Substantial Losses",
+                            "url": "https://www.facebook.com/codingcompetitions/hacker-cup/2024/round-1/problems/C"
+                        },
+                        {
+                            "name": "Substitution Cipher",
+                            "url": "https://www.facebook.com/codingcompetitions/hacker-cup/2024/round-1/problems/D"
+                        },
+                        {
+                            "name": "Wildcard Submissions",
+                            "url": "https://www.facebook.com/codingcompetitions/hacker-cup/2024/round-1/problems/E"
+                        }
+                    ]
+                },
+                {
+                    "name": "round-2",
+                    "url": "https://www.facebook.com/codingcompetitions/hacker-cup/2024/round-2",
+                    "problems": [
+                        {
+                            "name": "Cottontail Climb (Part 1)",
+                            "url": "https://www.facebook.com/codingcompetitions/hacker-cup/2024/round-2/problems/A1"
+                        },
+                        {
+                            "name": "Cottontail Climb (Part 2)",
+                            "url": "https://www.facebook.com/codingcompetitions/hacker-cup/2024/round-2/problems/A2"
+                        },
+                        {
+                            "name": "Four in a Burrow",
+                            "url": "https://www.facebook.com/codingcompetitions/hacker-cup/2024/round-2/problems/B"
+                        },
+                        {
+                            "name": "Bunny Hopscotch",
+                            "url": "https://www.facebook.com/codingcompetitions/hacker-cup/2024/round-2/problems/C"
+                        },
+                        {
+                            "name": "Splitting Hares",
+                            "url": "https://www.facebook.com/codingcompetitions/hacker-cup/2024/round-2/problems/D"
+                        }
+                    ]
+                },
+                {
+                    "name": "round-3",
+                    "url": "https://www.facebook.com/codingcompetitions/hacker-cup/2024/round-3",
+                    "problems": [
+                        {
+                            "name": "Set, Cover",
+                            "url": "https://www.facebook.com/codingcompetitions/hacker-cup/2024/round-3/problems/A"
+                        },
+                        {
+                            "name": "Least Common Ancestor",
+                            "url": "https://www.facebook.com/codingcompetitions/hacker-cup/2024/round-3/problems/B"
+                        },
+                        {
+                            "name": "Coin Change",
+                            "url": "https://www.facebook.com/codingcompetitions/hacker-cup/2024/round-3/problems/C"
+                        },
+                        {
+                            "name": "Min-flow Max-cut",
+                            "url": "https://www.facebook.com/codingcompetitions/hacker-cup/2024/round-3/problems/D"
+                        },
+                        {
+                            "name": "All Triplets Shortest Path (Part 1)",
+                            "url": "https://www.facebook.com/codingcompetitions/hacker-cup/2024/round-3/problems/E1"
+                        },
+                        {
+                            "name": "All Triplets Shortest Path (Part 2)",
+                            "url": "https://www.facebook.com/codingcompetitions/hacker-cup/2024/round-3/problems/E2"
+                        }
+                    ]
+                },
+                {
+                    "name": "final-round",
+                    "url": "https://www.facebook.com/codingcompetitions/hacker-cup/2024/final-round",
+                    "problems": [
+                        {
+                            "name": "Duplicate Order",
+                            "url": "https://www.facebook.com/codingcompetitions/hacker-cup/2024/final-round/problems/A"
+                        },
+                        {
+                            "name": "Distributed Server",
+                            "url": "https://www.facebook.com/codingcompetitions/hacker-cup/2024/final-round/problems/B"
+                        },
+                        {
+                            "name": "Chicken Tender",
+                            "url": "https://www.facebook.com/codingcompetitions/hacker-cup/2024/final-round/problems/C"
+                        },
+                        {
+                            "name": "Sushi Platter",
+                            "url": "https://www.facebook.com/codingcompetitions/hacker-cup/2024/final-round/problems/D"
+                        },
+                        {
+                            "name": "Snake Cover",
+                            "url": "https://www.facebook.com/codingcompetitions/hacker-cup/2024/final-round/problems/E"
+                        },
+                        {
+                            "name": "Pizza Broiler",
+                            "url": "https://www.facebook.com/codingcompetitions/hacker-cup/2024/final-round/problems/F"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "2023",
+            "url": "https://www.facebook.com/codingcompetitions/hacker-cup/2023",
+            "contests": [
+                {
+                    "name": "practice-round",
+                    "url": "https://www.facebook.com/codingcompetitions/hacker-cup/2023/practice-round",
+                    "problems": [
+                        {
+                            "name": "Cheeseburger Corollary 1",
+                            "url": "https://www.facebook.com/codingcompetitions/hacker-cup/2023/practice-round/problems/A1"
+                        },
+                        {
+                            "name": "Cheeseburger Corollary 2",
+                            "url": "https://www.facebook.com/codingcompetitions/hacker-cup/2023/practice-round/problems/A2"
+                        },
+                        {
+                            "name": "Dim Sum Delivery",
+                            "url": "https://www.facebook.com/codingcompetitions/hacker-cup/2023/practice-round/problems/B"
+                        },
+                        {
+                            "name": "Two Apples a Day",
+                            "url": "https://www.facebook.com/codingcompetitions/hacker-cup/2023/practice-round/problems/C"
+                        },
+                        {
+                            "name": "Road to Nutella",
+                            "url": "https://www.facebook.com/codingcompetitions/hacker-cup/2023/practice-round/problems/D"
+                        }
+                    ]
+                },
+                {
+                    "name": "round-1",
+                    "url": "https://www.facebook.com/codingcompetitions/hacker-cup/2023/round-1",
+                    "problems": [
+                        {
+                            "name": "Here Comes Santa Claus",
+                            "url": "https://www.facebook.com/codingcompetitions/hacker-cup/2023/round-1/problems/A"
+                        },
+                        {
+                            "name": "Sum 41 (Chapter 1)",
+                            "url": "https://www.facebook.com/codingcompetitions/hacker-cup/2023/round-1/problems/B1"
+                        },
+                        {
+                            "name": "Sum 41 (Chapter 2)",
+                            "url": "https://www.facebook.com/codingcompetitions/hacker-cup/2023/round-1/problems/B2"
+                        },
+                        {
+                            "name": "Back in Black (Chapter 1)",
+                            "url": "https://www.facebook.com/codingcompetitions/hacker-cup/2023/round-1/problems/C1"
+                        },
+                        {
+                            "name": "Back in Black (Chapter 2)",
+                            "url": "https://www.facebook.com/codingcompetitions/hacker-cup/2023/round-1/problems/C2"
+                        },
+                        {
+                            "name": "Today is Gonna be a Great Day",
+                            "url": "https://www.facebook.com/codingcompetitions/hacker-cup/2023/round-1/problems/D"
+                        },
+                        {
+                            "name": "Bohemian Rap-sody",
+                            "url": "https://www.facebook.com/codingcompetitions/hacker-cup/2023/round-1/problems/E"
+                        }
+                    ]
+                },
+                {
+                    "name": "round-2",
+                    "url": "https://www.facebook.com/codingcompetitions/hacker-cup/2023/round-2",
+                    "problems": [
+                        {
+                            "name": "Ready, Go (Part 1)",
+                            "url": "https://www.facebook.com/codingcompetitions/hacker-cup/2023/round-2/problems/A1"
+                        },
+                        {
+                            "name": "Ready, Go (Part 2)",
+                            "url": "https://www.facebook.com/codingcompetitions/hacker-cup/2023/round-2/problems/A2"
+                        },
+                        {
+                            "name": "Meta Game",
+                            "url": "https://www.facebook.com/codingcompetitions/hacker-cup/2023/round-2/problems/B"
+                        },
+                        {
+                            "name": "Wiki Race",
+                            "url": "https://www.facebook.com/codingcompetitions/hacker-cup/2023/round-2/problems/C"
+                        },
+                        {
+                            "name": "Tower Rush",
+                            "url": "https://www.facebook.com/codingcompetitions/hacker-cup/2023/round-2/problems/D"
+                        }
+                    ]
+                },
+                {
+                    "name": "round-3",
+                    "url": "https://www.facebook.com/codingcompetitions/hacker-cup/2023/round-3",
+                    "problems": [
+                        {
+                            "name": "Spooky Splits",
+                            "url": "https://www.facebook.com/codingcompetitions/hacker-cup/2023/round-3/problems/A"
+                        },
+                        {
+                            "name": "Hash Slinger",
+                            "url": "https://www.facebook.com/codingcompetitions/hacker-cup/2023/round-3/problems/B"
+                        },
+                        {
+                            "name": "Krab-otage",
+                            "url": "https://www.facebook.com/codingcompetitions/hacker-cup/2023/round-3/problems/C"
+                        },
+                        {
+                            "name": "Double Stars",
+                            "url": "https://www.facebook.com/codingcompetitions/hacker-cup/2023/round-3/problems/D"
+                        },
+                        {
+                            "name": "Similar Ships",
+                            "url": "https://www.facebook.com/codingcompetitions/hacker-cup/2023/round-3/problems/E"
+                        }
+                    ]
+                },
+                {
+                    "name": "final-round",
+                    "url": "https://www.facebook.com/codingcompetitions/hacker-cup/2023/final-round",
+                    "problems": [
+                        {
+                            "name": "Programming Paths (Part 1)",
+                            "url": "https://www.facebook.com/codingcompetitions/hacker-cup/2023/final-round/problems/A1"
+                        },
+                        {
+                            "name": "Programming Paths (Part 2)",
+                            "url": "https://www.facebook.com/codingcompetitions/hacker-cup/2023/final-round/problems/A2"
+                        },
+                        {
+                            "name": "Transposing Tiles",
+                            "url": "https://www.facebook.com/codingcompetitions/hacker-cup/2023/final-round/problems/B"
+                        },
+                        {
+                            "name": "Resisting Robots",
+                            "url": "https://www.facebook.com/codingcompetitions/hacker-cup/2023/final-round/problems/C"
+                        },
+                        {
+                            "name": "Nearly Nim",
+                            "url": "https://www.facebook.com/codingcompetitions/hacker-cup/2023/final-round/problems/D"
+                        },
+                        {
+                            "name": "Dealing Decks",
+                            "url": "https://www.facebook.com/codingcompetitions/hacker-cup/2023/final-round/problems/E"
+                        },
+                        {
+                            "name": "Cacti Cartography",
+                            "url": "https://www.facebook.com/codingcompetitions/hacker-cup/2023/final-round/problems/F"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
             "name": "2022",
             "url": "https://www.facebook.com/codingcompetitions/hacker-cup/2022",
             "contests": [
@@ -93,7 +487,66 @@
                 {
                     "name": "round-3",
                     "url": "https://www.facebook.com/codingcompetitions/hacker-cup/2022/round-3",
-                    "problems": []
+                    "problems": [
+                        {
+                            "name": "Fourth Player",
+                            "url": "https://www.facebook.com/codingcompetitions/hacker-cup/2022/round-3/problems/A"
+                        },
+                        {
+                            "name": "Third Trie",
+                            "url": "https://www.facebook.com/codingcompetitions/hacker-cup/2022/round-3/problems/B"
+                        },
+                        {
+                            "name": "Second Mistake",
+                            "url": "https://www.facebook.com/codingcompetitions/hacker-cup/2022/round-3/problems/C"
+                        },
+                        {
+                            "name": "First Time - Chapter 1",
+                            "url": "https://www.facebook.com/codingcompetitions/hacker-cup/2022/round-3/problems/D1"
+                        },
+                        {
+                            "name": "First Time - Chapter 2",
+                            "url": "https://www.facebook.com/codingcompetitions/hacker-cup/2022/round-3/problems/D2"
+                        },
+                        {
+                            "name": "Zero Crossings - Chapter 1",
+                            "url": "https://www.facebook.com/codingcompetitions/hacker-cup/2022/round-3/problems/E1"
+                        },
+                        {
+                            "name": "Zero Crossings - Chapter 2",
+                            "url": "https://www.facebook.com/codingcompetitions/hacker-cup/2022/round-3/problems/E2"
+                        }
+                    ]
+                },
+                {
+                    "name": "final-round",
+                    "url": "https://www.facebook.com/codingcompetitions/hacker-cup/2022/final-round",
+                    "problems": [
+                        {
+                            "name": "ML Modeling",
+                            "url": "https://www.facebook.com/codingcompetitions/hacker-cup/2022/final-round/problems/A"
+                        },
+                        {
+                            "name": "Emerald Exhibiting",
+                            "url": "https://www.facebook.com/codingcompetitions/hacker-cup/2022/final-round/problems/B"
+                        },
+                        {
+                            "name": "Tile Transposing",
+                            "url": "https://www.facebook.com/codingcompetitions/hacker-cup/2022/final-round/problems/C"
+                        },
+                        {
+                            "name": "Alphabet Adventuring",
+                            "url": "https://www.facebook.com/codingcompetitions/hacker-cup/2022/final-round/problems/D"
+                        },
+                        {
+                            "name": "Hazelnut Harvesting",
+                            "url": "https://www.facebook.com/codingcompetitions/hacker-cup/2022/final-round/problems/E"
+                        },
+                        {
+                            "name": "Cup Counterbalancing",
+                            "url": "https://www.facebook.com/codingcompetitions/hacker-cup/2022/final-round/problems/F"
+                        }
+                    ]
                 }
             ]
         },

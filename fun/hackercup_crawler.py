@@ -51,7 +51,7 @@ def crawl_problem_name(problem_url):
     driver.get(problem_url)
     title = driver.find_element(
         By.XPATH,
-        "//div[contains(@class, 'qntmu8s7') and contains(@class, 'igjjae4c') and contains(@class, 'tq4zoyjo') and contains(@class, 'bq6c9xl4')]",
+        "//div[contains(@class, 'xngnso2') and contains(@class, 'x117nqv4') and contains(@class, 'x1qb5hxa') and contains(@class, 'xxymvpz')]",
     ).text
 
     return title[title.find(":") + 2 :]
@@ -84,12 +84,14 @@ def main():
         if any(s["name"] == season["name"] for s in dataset["seasons"]):
             break
 
-        dataset["seasons"].insert(0, season)
+        dataset["seasons"].append(season)
 
         season["contests"] = crawl_contests(season)
 
         for contest in season["contests"]:
             contest["problems"] = crawl_problems(season, contest)
+
+    dataset["seasons"].sort(key=lambda season: season["name"], reverse=True)
 
     with open("hackercup_dataset.json", "w") as f:
         json.dump(dataset, f, indent=4)
