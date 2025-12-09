@@ -1594,13 +1594,16 @@
               "url": "https://github.com/google/coding-competitions-archive/raw/main/codejam/2009/world_finals/wi-fi_towers/statement.pdf"
             },
             {
-              "name": "Doubly-sorted Grid"
+              "name": "Doubly-sorted Grid",
+              "url": "https://github.com/google/coding-competitions-archive/raw/main/codejam/2009/world_finals/doubly-sorted_grid/statement.pdf"
             },
             {
-              "name": "Marbles"
+              "name": "Marbles",
+              "url": "https://github.com/google/coding-competitions-archive/raw/main/codejam/2009/world_finals/marbles/statement.pdf"
             },
             {
-              "name": "Lights"
+              "name": "Lights",
+              "url": "https://github.com/google/coding-competitions-archive/raw/main/codejam/2009/world_finals/lights/statement.pdf"
             }
           ]
         },
@@ -1608,17 +1611,20 @@
           "name": "Round 3",
           "problems": [
             {
-              "name": "EZ-Sokoban"
+              "name": "EZ-Sokoban",
+              "url": "https://github.com/google/coding-competitions-archive/raw/main/codejam/2009/round_3/ez-sokoban/statement.pdf"
             },
             {
-              "name": "Alphabetomials"
+              "name": "Alphabetomials",
+              "url": "https://github.com/google/coding-competitions-archive/raw/main/codejam/2009/round_3/alphabetomials/statement.pdf"
             },
             {
               "name": "Football Team",
               "url": "https://github.com/google/coding-competitions-archive/raw/main/codejam/2009/round_3/football_team/statement.pdf"
             },
             {
-              "name": "Interesting Ranges"
+              "name": "Interesting Ranges",
+              "url": "https://github.com/google/coding-competitions-archive/raw/main/codejam/2009/round_3/interesting_ranges/statement.pdf"
             }
           ]
         },
@@ -1630,7 +1636,8 @@
               "url": "https://github.com/google/coding-competitions-archive/raw/main/codejam/2009/round_2/crazy_rows/statement.pdf"
             },
             {
-              "name": "A Digging Problem"
+              "name": "A Digging Problem",
+              "url": "https://github.com/google/coding-competitions-archive/raw/main/codejam/2009/round_2/a_digging_problem/statement.pdf"
             },
             {
               "name": "Stock Charts",
@@ -1646,10 +1653,12 @@
           "name": "Round 1C",
           "problems": [
             {
-              "name": "All Your Base"
+              "name": "All Your Base",
+              "url": "https://github.com/google/coding-competitions-archive/raw/main/codejam/2009/round_1c/all_your_base/statement.pdf"
             },
             {
-              "name": "Center of Mass"
+              "name": "Center of Mass",
+              "url": "https://github.com/google/coding-competitions-archive/raw/main/codejam/2009/round_1c/center_of_mass/statement.pdf"
             },
             {
               "name": "Bribe the Prisoners",
@@ -1661,13 +1670,16 @@
           "name": "Round 1B",
           "problems": [
             {
-              "name": "Decision Tree"
+              "name": "Decision Tree",
+              "url": "https://github.com/google/coding-competitions-archive/raw/main/codejam/2009/round_1b/decision_tree/statement.pdf"
             },
             {
-              "name": "The Next Number"
+              "name": "The Next Number",
+              "url": "https://github.com/google/coding-competitions-archive/raw/main/codejam/2009/round_1b/the_next_number/statement.pdf"
             },
             {
-              "name": "Square Math"
+              "name": "Square Math",
+              "url": "https://github.com/google/coding-competitions-archive/raw/main/codejam/2009/round_1b/square_math/statement.pdf"
             }
           ]
         },
@@ -1675,13 +1687,16 @@
           "name": "Round 1A",
           "problems": [
             {
-              "name": "Multi-base happiness"
+              "name": "Multi-base happiness",
+              "url": "https://github.com/google/coding-competitions-archive/raw/main/codejam/2009/round_1a/multi-base_happiness/statement.pdf"
             },
             {
-              "name": "Crossing the Road"
+              "name": "Crossing the Road",
+              "url": "https://github.com/google/coding-competitions-archive/raw/main/codejam/2009/round_1a/crossing_the_road/statement.pdf"
             },
             {
-              "name": "Collecting Cards"
+              "name": "Collecting Cards",
+              "url": "https://github.com/google/coding-competitions-archive/raw/main/codejam/2009/round_1a/collecting_cards/statement.pdf"
             }
           ]
         },
@@ -1689,13 +1704,16 @@
           "name": "Qualification Round",
           "problems": [
             {
-              "name": "Alien Language"
+              "name": "Alien Language",
+              "url": "https://github.com/google/coding-competitions-archive/raw/main/codejam/2009/qualification_round/alien_language/statement.pdf"
             },
             {
-              "name": "Watersheds"
+              "name": "Watersheds",
+              "url": "https://github.com/google/coding-competitions-archive/raw/main/codejam/2009/qualification_round/watersheds/statement.pdf"
             },
             {
-              "name": "Welcome to Code Jam"
+              "name": "Welcome to Code Jam",
+              "url": "https://github.com/google/coding-competitions-archive/raw/main/codejam/2009/qualification_round/welcome_to_code_jam/statement.pdf"
             }
           ]
         }
