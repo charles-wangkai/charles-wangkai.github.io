@@ -14,9 +14,12 @@ GM_addStyle(`
     .topic-tags.solved span { display: inline !important; }
 
     .problem-card.solved { background: green !important; }
+    .problem-card.skipped { background: gray !important; }
 `);
 
 (async () => {
+  const SKIPPED_PROBLEM_NAMES = new Set(["CircuitWire"]);
+
   const { tree } = await new Promise((resolve) =>
     GM_xmlhttpRequest({
       method: "GET",
@@ -38,7 +41,9 @@ GM_addStyle(`
       const name = card
         .querySelector(".problem-summary h2")
         ?.textContent.trim();
-      if (files.has(`${name}.java`)) {
+      if (SKIPPED_PROBLEM_NAMES.has(name)) {
+        card.classList.add("skipped");
+      } else if (files.has(`${name}.java`)) {
         card.querySelector(".topic-tags")?.classList.add("solved");
         card.classList.add("solved");
       }
