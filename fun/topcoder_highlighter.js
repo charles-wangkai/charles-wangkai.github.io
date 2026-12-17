@@ -20,6 +20,10 @@ GM_addStyle(`
 (async () => {
   const SKIPPED_PROBLEM_NAMES = new Set(["CircuitWire"]);
 
+  const PROBLEM_URL_TO_NAME = new Map([
+    ["/SRM/ProblemStatement/pm/1680/index.html", "Dominoes2"],
+  ]);
+
   const { tree } = await new Promise((resolve) =>
     GM_xmlhttpRequest({
       method: "GET",
@@ -38,9 +42,10 @@ GM_addStyle(`
 
   const update = () => {
     document.querySelectorAll(".problem-card").forEach((card) => {
-      const name = card
-        .querySelector(".problem-summary h2")
-        ?.textContent.trim();
+      const name =
+        PROBLEM_URL_TO_NAME.get(card.getAttribute("href")) ??
+        card.querySelector(".problem-summary h2")?.textContent.trim();
+
       if (SKIPPED_PROBLEM_NAMES.has(name)) {
         card.classList.add("skipped");
       } else if (files.has(`${name}.java`)) {
